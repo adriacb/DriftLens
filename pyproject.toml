@@ -1,7 +1,7 @@
 [project]
-name = "failure-pattern-mining"
+name = "driftlens"
 version = "0.1.0"
-description = "Failure Pattern Mining Layer — automated taxonomy of agent execution failures"
+description = "DriftLens — automated taxonomy of agent execution failures"
 readme = "README.md"
 authors = [
     { name = "Adria Cabello", email = "cabl.adria@gmail.com" }
@@ -23,7 +23,7 @@ dependencies = [
 ]
 
 [project.scripts]
-fpm = "failure_pattern_mining.cli:main"
+driftlens = "driftlens.cli:main"
 
 [dependency-groups]
 dev = [

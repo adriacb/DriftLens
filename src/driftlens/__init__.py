@@ -1,5 +1,5 @@
 """
-Failure Pattern Mining Layer.
+DriftLens.
 
 Automated taxonomy of agent execution failures from production traces.
 
